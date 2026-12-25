@@ -41,6 +41,7 @@ Chrome Web Store에 등록되면 Chrome이 자동으로 업데이트합니다.
 - DeepL API 키가 필요합니다. Free/Pro 키를 자동으로 구분하며, 번역할 자막 문장은 선택한 번역 API로 전송됩니다.
 - 강의 자막(CC)이 WebVTT로 로드되어야 합니다. Udemy 자동 생성 자막과 Google Drive 자동 백업을 지원합니다.
 - API 키는 브라우저에만 저장됩니다. 번역은 사용자의 API 키로 요청하며 LectureTranslate 서버는 없습니다. Google Drive를 연결하면 번역 기록이 내 Drive에도 자동 백업됩니다.
+- DeepL API 카드 아래에서 문자 사용량(여러 키면 합계)을 표시합니다. DeepL API Pro는 다음 리셋 날짜도 함께 표시하고, API Free·Pro Classic은 DeepL API가 리셋 날짜를 제공하지 않습니다.
 - 원문·번역 기록은 `내 보관함`에서 확인하고 JSON으로 백업할 수 있습니다. JSON에는 API 키가 들어가지 않습니다.
 - 바뀐 내용과 이전 버전은 [Releases](https://github.com/lakP44/lingodock_releases/releases)에서 볼 수 있습니다.
 
