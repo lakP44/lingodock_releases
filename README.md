@@ -1,12 +1,12 @@
-# LectureLingo Releases
+# LectureTranslate Releases
 
-LectureLingo는 강의 영상의 자막을 DeepL·OpenAI 호환 API·Google Gemini로 번역해
+LectureTranslate는 강의 영상의 자막을 DeepL·OpenAI 호환 API·Google Gemini로 번역해
 영상 위에 보여주고, 번역 기록을 브라우저에 쌓아 두는 Chrome 확장 프로그램입니다.
 Google Drive를 연결하면 번역 기록을 자동으로 백업하고 다른 PC에서 불러옵니다.
 
 ![번역 자막이 표시된 강의 화면](docs/lecture-overlay.png)
 
-![LectureLingo 팝업](docs/popup.png)
+![LectureTranslate 팝업](docs/popup.png)
 
 > 이 저장소에는 설치용 빌드만 있습니다. 소스 코드는 비공개 저장소에서 관리합니다.  
 > Udemy, DeepL과 제휴하거나 공식 승인을 받은 프로젝트가 아닙니다.
@@ -15,10 +15,10 @@ Google Drive를 연결하면 번역 기록을 자동으로 백업하고 다른 P
 
 **[최신 버전 ZIP 내려받기](https://github.com/lakP44/lingodock_releases/releases/latest/download/lingodock-extension.zip)**
 
-1. ZIP을 내려받아 원하는 폴더에 풉니다. (예: `문서\LectureLingo\extension`)
+1. ZIP을 내려받아 원하는 폴더에 풉니다. (예: `문서\LectureTranslate\extension`)
 2. Chrome 주소창에 `chrome://extensions`를 입력하고 오른쪽 위 **개발자 모드**를 켭니다.
 3. **압축 해제된 확장 프로그램을 로드**를 눌러 방금 푼 폴더를 선택합니다.
-4. 툴바의 LectureLingo 아이콘을 열어 DeepL API 키를 입력하고 **저장**을 누릅니다.
+4. 툴바의 LectureTranslate 아이콘을 열어 DeepL API 키를 입력하고 **저장**을 누릅니다.
    키를 여러 개 쓰려면 **TXT 불러오기**로 한 줄에 키 하나씩 적은 `.txt`/`.ini`
    파일을 불러오거나 입력칸에 여러 줄을 붙여넣습니다. 한 키가 한도에 도달하면 다음
    키로 자동으로 넘어갑니다.
@@ -30,7 +30,7 @@ Chrome/Chromium 111 이상에서 동작하도록 만들었습니다. 한국어 W
 
 1. 새 ZIP을 내려받습니다.
 2. 처음 설치 때 사용한 **같은 폴더**에 덮어씁니다.
-3. `chrome://extensions`의 LectureLingo 카드에서 **새로고침(↻)**을 누릅니다.
+3. `chrome://extensions`의 LectureTranslate 카드에서 **새로고침(↻)**을 누릅니다.
 4. 열려 있던 Udemy 강의 탭을 새로고침합니다.
 
 같은 폴더를 유지해야 저장된 번역과 설정이 남습니다. 이 방법은 수동 업데이트입니다.
@@ -40,7 +40,7 @@ Chrome Web Store에 등록되면 Chrome이 자동으로 업데이트합니다.
 
 - DeepL API 키가 필요합니다. Free/Pro 키를 자동으로 구분하며, 번역할 자막 문장은 선택한 번역 API로 전송됩니다.
 - 강의 자막(CC)이 WebVTT로 로드되어야 합니다. Udemy 자동 생성 자막과 Google Drive 자동 백업을 지원합니다.
-- API 키는 브라우저에만 저장됩니다. 번역은 사용자의 API 키로 요청하며 LectureLingo 서버는 없습니다. Google Drive를 연결하면 번역 기록이 내 Drive에도 자동 백업됩니다.
+- API 키는 브라우저에만 저장됩니다. 번역은 사용자의 API 키로 요청하며 LectureTranslate 서버는 없습니다. Google Drive를 연결하면 번역 기록이 내 Drive에도 자동 백업됩니다.
 - 원문·번역 기록은 `내 보관함`에서 확인하고 JSON으로 백업할 수 있습니다. JSON에는 API 키가 들어가지 않습니다.
 - 바뀐 내용과 이전 버전은 [Releases](https://github.com/lakP44/lingodock_releases/releases)에서 볼 수 있습니다.
 
