@@ -1,6 +1,6 @@
 # LectureTranslate Releases
 
-LectureTranslate는 강의 영상의 자막을 DeepL·OpenAI 호환 API·Google Gemini로 번역해
+LectureTranslate는 Udemy 강의 영상의 자막을 DeepL·OpenAI 호환 API·Google Gemini로 번역해
 영상 위에 보여주고, 번역 기록을 브라우저에 쌓아 두는 Chrome 확장 프로그램입니다.
 Google Drive를 연결하면 번역 기록을 자동으로 백업하고 다른 PC에서 불러옵니다.
 
@@ -38,6 +38,8 @@ Chrome Web Store에 등록되면 Chrome이 자동으로 업데이트합니다.
 
 ## 사용 전에 알아두세요
 
+- 자막 카드의 ★ 버튼(또는 `Alt+B`)으로 현재 문장을 북마크하고, **내 보관함**의 ★ 북마크 필터에서 모아 해당 시각으로 이동할 수 있습니다.
+- 자막 카드의 ↻ 버튼(또는 `Alt+R`)으로 현재 문장을 다시 듣고, `Alt+L` 또는 설정의 `현재 문장 반복`으로 반복 재생할 수 있습니다.
 - DeepL API 키가 필요합니다. Free/Pro 키를 자동으로 구분하며, 번역할 자막 문장은 선택한 번역 API로 전송됩니다.
 - 강의 자막(CC)이 WebVTT로 로드되어야 합니다. Udemy 자동 생성 자막과 Google Drive 자동 백업을 지원합니다.
 - API 키는 브라우저에만 저장됩니다. 번역은 사용자의 API 키로 요청하며 LectureTranslate 서버는 없습니다. Google Drive를 연결하면 번역 기록이 내 Drive에도 자동 백업됩니다.
